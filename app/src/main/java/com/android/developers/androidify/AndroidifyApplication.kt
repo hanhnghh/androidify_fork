@@ -48,7 +48,7 @@ class AndroidifyApplication : Application(), SingletonImageLoader.Factory {
      *
      * If a problem is found, the offending call will be logged and the application will be killed.
      */
-    private fun setStrictModePolicy() {
+    fun setStrictModePolicy() {
         if (isDebuggable()) {
             StrictMode.setThreadPolicy(
                 Builder().detectAll().penaltyLog().build(),
